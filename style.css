@@ -93,8 +93,8 @@ textarea:not([rows]) {
     align-items: center;
     flex-direction: column;
     color: white;
-    min-height: 100vh;
-    min-width: 100vh;
+    min-height: 100dvh;
+    min-width: 1440px;
 }
 
 .sizes {
@@ -108,29 +108,32 @@ textarea:not([rows]) {
     background-color: black;
 }
 
-html {
-    font-size: 62.5%;
-}
-
-body {
-    font-size: 1.6rem;
-}
-
-span {
-    font-size: 1.6rem;
-    margin: 1.6rem 3.2rem;
+@media screen and (max-width: 1440px) {
+    .content {
+        min-height: 100dvh;
+        min-width: 100dvw;
+        margin: 0 2rem;
+    }
 }
 
 @media screen and (max-width: 1024px) {
-    
+    html { font-size: 56.25%;}
+    .content {
+        min-width: 100dvw;
+    }
 }
 
 @media screen and (max-width: 768px) {
-    html {
-        font-size: 56.25%;
+    html {font-size: 50%;}
+    .content {
+        min-width: 480px;
     }
 }
 
 @media screen and (max-width: 480px) {
-    
+    html { font-size: 43.75%;}
+    .content {
+        margin: 0 2rem;
+        min-width: 100dvw;
+    }
 }
