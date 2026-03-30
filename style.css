@@ -11,6 +11,7 @@ html {
     -webkit-text-size-adjust: none;
     text-size-adjust: none;
     font-family: sans-serif;
+    font-size: 62.5%;
 }
 
 body,
@@ -32,8 +33,14 @@ ol[role="list"] {
 }
 
 body {
+    font-size: 1.6rem;
     min-height: 100vh;
+    min-width: 100dvw;
     line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
 h1,
@@ -111,22 +118,19 @@ textarea:not([rows]) {
 @media screen and (max-width: 1440px) {
     .content {
         min-height: 100dvh;
-        min-width: 100dvw;
-        margin: 0 2rem;
+        min-width: 95dvw;
     }
 }
 
 @media screen and (max-width: 1024px) {
     html { font-size: 56.25%;}
-    .content {
-        min-width: 100dvw;
-    }
 }
 
 @media screen and (max-width: 768px) {
     html {font-size: 50%;}
     .content {
         min-width: 480px;
+        min-height: 100dvh;
     }
 }
 
@@ -134,6 +138,7 @@ textarea:not([rows]) {
     html { font-size: 43.75%;}
     .content {
         margin: 0 2rem;
-        min-width: 100dvw;
+        min-width: 80dvw;
+        min-height: 100dvh;
     }
 }
